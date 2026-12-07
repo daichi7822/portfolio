@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>開発実績ポートフォリオ | Daichi Hashimoto</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; color:#1a1a1a; background:#fafafa; line-height:1.7; }
+  header { background:#111; color:#fff; padding:56px 20px 44px; text-align:center; }
+  header h1 { font-size:28px; letter-spacing:.08em; margin-bottom:10px; }
+  header p { color:#bbb; font-size:14px; }
+  main { max-width:960px; margin:0 auto; padding:40px 20px 64px; }
+  h2 { font-size:20px; border-left:5px solid #111; padding-left:12px; margin:44px 0 8px; }
+  .sec-desc { color:#555; font-size:14px; margin-bottom:20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:18px; }
+  .card { background:#fff; border:1px solid #e2e2e2; border-radius:10px; padding:20px; display:flex; flex-direction:column; }
+  .card h3 { font-size:16px; margin-bottom:6px; }
+  .card .tech { color:#0b62d6; font-size:12px; font-weight:bold; margin-bottom:8px; }
+  .card p { color:#444; font-size:13.5px; flex:1; }
+  .card .links { margin-top:14px; }
+  .card a { display:inline-block; background:#111; color:#fff; text-decoration:none; font-size:13px; padding:7px 14px; border-radius:6px; margin:0 6px 6px 0; }
+  .card a.sub { background:#fff; color:#111; border:1px solid #111; }
+  .card a:hover { opacity:.8; }
+  .badge { display:inline-block; background:#eef4ff; color:#0b62d6; border-radius:4px; font-size:11px; padding:2px 8px; margin-bottom:8px; align-self:flex-start; }
+  .badge.mock { background:#fff4e0; color:#9a6a00; }
+  .note { background:#fff; border:1px solid #e2e2e2; border-radius:10px; padding:18px 20px; font-size:13.5px; color:#444; margin-top:44px; }
+  footer { text-align:center; color:#999; font-size:12px; padding:24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>開発実績ポートフォリオ</h1>
+  <p>Daichi Hashimoto — Webシステム開発・サイト制作の実績一覧</p>
+</header>
+<main>
+
+  <h2>主な開発実績</h2>
+  <p class="sec-desc">設計・開発を主導した代表的な4件です。</p>
+  <div class="grid">
+
+    <div class="card">
+      <span class="badge">実務導入</span>
+      <h3>勤怠・経費報告システム</h3>
+      <div class="tech">Google Apps Script / Googleスプレッドシート / LINE Messaging API</div>
+      <p>公式LINEに金額や内容を送るだけで、経費・勤怠データをスプレッドシートへ自動記録する仕組みを構築。税理士事務所へ提供し、実際の業務で使用されました。手作業の転記をなくし、月次の集計作業を効率化しました。</p>
+      <div class="links"><span style="font-size:12px;color:#888;">※ 提供先の業務システムのため、公開デモはありません</span></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>メンズ美容ケアブランド「TetrA」公式ECサイト</h3>
+      <div class="tech">PHP / MySQL / JavaScript</div>
+      <p>商品購入・定期購入・会員登録・マイページ・管理画面までを含むECサイトをゼロから構築。フロント33ページ＋管理画面13ページの画面モックを公開しています（決済等の実処理は無効化）。</p>
+      <div class="links"><a href="https://daichi7822.github.io/tetora-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge">稼働中</span>
+      <h3>Mensetukun（面接日程調整ツール）</h3>
+      <div class="tech">TypeScript / Next.js / LINE連携</div>
+      <p>求人応募者との面接日程調整を自動化するツール。応募者が届いたURLから希望日時を選ぶと、店舗側の管理画面に反映されます。店舗側・応募者側の両画面が稼働しています。</p>
+      <div class="links">
+        <a href="https://mensetukun.vercel.app/shop/applicants" target="_blank" rel="noopener">店舗側画面</a>
+        <a class="sub" href="https://mensetukun.vercel.app/user/test" target="_blank" rel="noopener">応募者側画面</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="badge">稼働中・論文</span>
+      <h3>ReviChain（ブロックチェーンレビューシステム）</h3>
+      <div class="tech">TypeScript / Solidity / スマートコントラクト / PayPay決済</div>
+      <p>決済証明と連動してレビューの信頼性を担保する、ブロックチェーン上のレビュー投稿システム。国際会議で論文発表を行いました。</p>
+      <div class="links">
+        <a href="https://revichain.vercel.app/" target="_blank" rel="noopener">サイトを見る</a>
+        <a class="sub" href="https://ieeexplore.ieee.org/document/11012762" target="_blank" rel="noopener">IEEE論文</a>
+      </div>
+    </div>
+
+  </div>
+
+  <h2>その他の制作実績</h2>
+  <p class="sec-desc">受託制作したWebサイト・LPの一覧です。実サイトが公開中のものは実サイトへ、終了したものは画面モック（決済・お問い合わせ等の実処理は無効化）へリンクしています。</p>
+  <div class="grid">
+
+    <div class="card">
+      <span class="badge">実サイト</span>
+      <h3>Brasserie Laiton</h3>
+      <div class="tech">HTML / CSS / JavaScript</div>
+      <p>フレンチレストランの店舗Webサイト制作。</p>
+      <div class="links"><a href="https://www.laiton.tokyo/" target="_blank" rel="noopener">実サイトを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge">実サイト</span>
+      <h3>ONE LINK</h3>
+      <div class="tech">HTML / CSS / JavaScript</div>
+      <p>キックボクシング＆フィットネスジムの店舗Webサイト制作（予約・求人フォーム付き）。</p>
+      <div class="links"><a href="https://one-link.style/" target="_blank" rel="noopener">実サイトを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge">稼働中</span>
+      <h3>AIコンサルタント サイト</h3>
+      <div class="tech">HTML / CSS（Vercel公開）</div>
+      <p>AIコンサルティングサービスの紹介サイト。</p>
+      <div class="links"><a href="https://ai-consultant-website-ebon.vercel.app" target="_blank" rel="noopener">サイトを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>卸売業 コーポレートサイト</h3>
+      <div class="tech">PHP / HTML / CSS / JavaScript</div>
+      <p>会社案内・沿革・採用ページを持つコーポレートサイト。「応募したくなる会社」をテーマに、採用ページの構成と導線を設計しました。</p>
+      <div class="links"><a href="https://daichi7822.github.io/chiyoda-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>浜田商店（仏壇・仏具店）</h3>
+      <div class="tech">HTML / CSS / PHP</div>
+      <p>商品カタログ（寺院用・仏具・仏壇の商品ページ多数）とカタログ請求フォームを持つ店舗サイト。</p>
+      <div class="links"><a href="https://daichi7822.github.io/hamadasyo-ten-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>五光工業（工業・建設）</h3>
+      <div class="tech">HTML / CSS / PHP</div>
+      <p>事業紹介・会社案内・施工実績・お問い合わせを持つ企業サイト。</p>
+      <div class="links"><a href="https://daichi7822.github.io/goko-kogyo-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>Cheval de Hyotan（飲食店）</h3>
+      <div class="tech">HTML / CSS / JavaScript</div>
+      <p>コンセプト・メニュー・店舗情報を日英対応で掲載したレストランサイト。</p>
+      <div class="links"><a href="https://daichi7822.github.io/newhyotanhp-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>高価買取MAX（車買取）</h3>
+      <div class="tech">HTML / CSS / JavaScript</div>
+      <p>即日現金化を訴求する車買取サービスのランディングページ。</p>
+      <div class="links"><a href="https://daichi7822.github.io/kaitorimax-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>メンズエステ予約サイト</h3>
+      <div class="tech">PHP / HTML / CSS</div>
+      <p>エリア・店舗（ルーム）別の空き状況表示と予約フォームを持つ、複数店舗展開型の予約サイト。予約送信は無効化しています。</p>
+      <div class="links"><a href="https://daichi7822.github.io/mensesthe-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>Broduct（商品管理アプリ）</h3>
+      <div class="tech">PHP / MySQL / JavaScript</div>
+      <p>ログイン機能付きの商品（カード）管理Webアプリ。登録・編集・並び替えなどのCRUD機能を実装。一覧データはデータベース連動のため、モックでは画面構成のみ再現しています。</p>
+      <div class="links"><a href="https://daichi7822.github.io/broduct-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>和太鼓団体 サイト</h3>
+      <div class="tech">HTML / CSS / JavaScript</div>
+      <p>公演プランや団体の魅力を紹介するランディングページ。</p>
+      <div class="links"><a href="https://daichi7822.github.io/denwadaiko-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>inspida</h3>
+      <div class="tech">PHP / HTML / CSS</div>
+      <p>事業内容・強み・サービスを紹介するシングルページサイト。</p>
+      <div class="links"><a href="https://daichi7822.github.io/inspida-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>ThirtyCreation</h3>
+      <div class="tech">PHP / HTML / CSS</div>
+      <p>お問い合わせフォーム（入力→確認の画面遷移）を持つWebサイト。</p>
+      <div class="links"><a href="https://daichi7822.github.io/thirtycreation-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>forstrich</h3>
+      <div class="tech">PHP / HTML / CSS</div>
+      <p>お問い合わせフォーム（入力→確認の画面遷移）を持つWebサイト。</p>
+      <div class="links"><a href="https://daichi7822.github.io/forstrich-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>richica LP</h3>
+      <div class="tech">HTML / CSS</div>
+      <p>サービス紹介ランディングページ。</p>
+      <div class="links"><a href="https://daichi7822.github.io/richicaLP-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+    <div class="card">
+      <span class="badge mock">画面モック</span>
+      <h3>ichica LP</h3>
+      <div class="tech">PHP / HTML / CSS</div>
+      <p>サービス紹介ランディングページ。</p>
+      <div class="links"><a href="https://daichi7822.github.io/ichicaLP-mock/" target="_blank" rel="noopener">デモを見る</a></div>
+    </div>
+
+  </div>
+
+  <div class="note">
+    <strong>デモについて：</strong>「画面モック」と表示したリンクは、制作実績の提示用に静的化した再現ページです。決済・お問い合わせ・予約などの実処理や送信はすべて無効化しており、画面遷移のみを再現しています。
+  </div>
+
+</main>
+<footer>© Daichi Hashimoto</footer>
+</body>
+</html>
